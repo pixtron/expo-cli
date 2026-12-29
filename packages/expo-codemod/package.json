@@ -28,7 +28,7 @@
     "globby": "^9.2.0",
     "jscodeshift": "0.6.4",
     "multimatch": "^4.0.0",
-    "semver": "^6.0.0",
+    "semver": "^5.7.3",
     "yargs-parser": "^13.1.0"
   },
   "devDependencies": {
